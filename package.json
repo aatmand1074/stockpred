@@ -1,0 +1,15 @@
+{
+  "name": "stockpredection",
+  "private": true,
+  "scripts": {
+    "dev:web": "pnpm --filter web dev",
+    "dev:api": "cd apps/api && uvicorn app.main:app --reload",
+    "build": "pnpm --filter web build",
+    "test": "pnpm --filter web test && cd apps/api && pytest",
+    "lint": "pnpm --filter web lint",
+    "typecheck": "pnpm --filter web typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}

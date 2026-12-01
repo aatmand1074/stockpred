@@ -1,0 +1,45 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Node
+node_modules/
+.pnpm-store/
+.next/
+out/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Test artifacts
+coverage/
+playwright-report/
+test-results/
+
+# Local tooling
+.playwright-mcp/
+.claude/settings.local.json
+*.tsbuildinfo
+*.db
+.claude/
+.agents/
+skills-lock.json
